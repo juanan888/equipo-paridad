@@ -15,5 +15,5 @@ Hoy el balance se sostiene sobre dos frentes complementarios. En la cancha, los 
 
 Aun así, la igualdad numérica en los pasaportes olímpicos no borra las asimetrías que persisten en el reglamento: siguen disputándose 157 pruebas masculinas frente a 152 femeninas, la lucha grecorromana continúa cerrada para las mujeres, el boxeo mantiene 6 categorías femeninas frente a 7 masculinas, el fútbol reúne a 12 selecciones femeninas contra 16 masculinas y el ciclismo de ruta conserva recorridos más cortos. La salida tardía ya terminó en el reloj; el desafío pendiente es que todas las líneas de llegada midan exactamente lo mismo.
 
-Tabla de Autoría: 
+## Tabla de Autoría: 
 
