@@ -1,7 +1,7 @@
-# TITULAR: 
+# Titular: 
 El camino escondido detrás de la paridad olímpica 
 
-## RESUMEN - ¿DE QUÉ TRATA LA HISTORIA?:  
+## Resumen - ¿De qué trata la historia?:  
 El 11 de agosto de 2024, París celebró los primeros Juegos Olímpicos con paridad numérica de cupos (50% hombres y 50% mujeres). Pero al cruzar los registros de Olympedia y del Comité Olímpico Internacional (1900–2024), el hallazgo principal es otro: esa igualdad no brotó de una apertura espontánea en la cancha. 
 La paridad fue el desenlace de una cadena precisa: primero, la entrada de mujeres a la dirigencia del COI en 1981 impulsó reformas institucionales; luego, el techo de tamaño fijado en Sídney 2000 obligó a frenar y recortar pruebas masculinas para hacer espacio a la aceleración femenina.  
 
