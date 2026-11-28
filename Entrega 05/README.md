@@ -1,0 +1,19 @@
+# Titular: 
+El camino escondido detrás de la paridad olímpica 
+
+## Resumen - ¿De qué trata la historia?:  
+El 11 de agosto de 2024, París celebró los primeros Juegos Olímpicos con paridad numérica de cupos (50% hombres y 50% mujeres). Pero al cruzar los registros de Olympedia y del Comité Olímpico Internacional (1900–2024), el hallazgo principal es otro: esa igualdad no brotó de una apertura espontánea en la cancha. 
+La paridad fue el desenlace de una cadena precisa: primero, la entrada de mujeres a la dirigencia del COI en 1981 impulsó reformas institucionales; luego, el techo de tamaño fijado en Sídney 2000 obligó a frenar y recortar pruebas masculinas para hacer espacio a la aceleración femenina.  
+
+## Hipótesis: 
+En los Juegos Olímpicos de Verano, la reducción de la brecha entre pruebas femeninas y masculinas hacia Paris 2024 no fue lineal ni temprana, sino que fue el resultado de una acumulación de cambios en las recientes ediciones, marcado por el aumento de pruebas femeninas y una pausa hacia el crecimiento de las pruebas masculinas.  
+
+### ¿Se logró demostrar?: 
+El recorrido entre 1900 y 2024 demuestra que la foto del 50/50 en París 2024 no fue un punto de llegada automático ni el fruto de una apertura espontánea. La paridad en la pista comenzó mucho antes en los escritorios: sin el ingreso de Flor Isava – Fonseca y Pirjo Häggman al COI en 1981 ni el techo operativo fijado en Sídney 2000, el programa habría seguido creciendo sobre una arquitectura desigual.
+
+Hoy el balance se sostiene sobre dos frentes complementarios. En la cancha, los 15 deportes históricos completaron su apertura femenina y París 2024 selló un empate inédito de 5.250 acreditaciones por sexo con 20 pruebas mixtas. En los escritorios, la representación femenina pasó de cero integrantes antes de 1981 al 40% actual de la asamblea del COI, un giro coronado en junio de 2025 con la llegada de Kirsty Coventry como la primera presidenta en la historia del organismo.
+
+Aun así, la igualdad numérica en los pasaportes olímpicos no borra las asimetrías que persisten en el reglamento: siguen disputándose 157 pruebas masculinas frente a 152 femeninas, la lucha grecorromana continúa cerrada para las mujeres, el boxeo mantiene 6 categorías femeninas frente a 7 masculinas, el fútbol reúne a 12 selecciones femeninas contra 16 masculinas y el ciclismo de ruta conserva recorridos más cortos. La salida tardía ya terminó en el reloj; el desafío pendiente es que todas las líneas de llegada midan exactamente lo mismo.
+
+## Tabla de Autoría: 
+
