@@ -16,4 +16,11 @@ Hoy el balance se sostiene sobre dos frentes complementarios. En la cancha, los 
 Aun así, la igualdad numérica en los pasaportes olímpicos no borra las asimetrías que persisten en el reglamento: siguen disputándose 157 pruebas masculinas frente a 152 femeninas, la lucha grecorromana continúa cerrada para las mujeres, el boxeo mantiene 6 categorías femeninas frente a 7 masculinas, el fútbol reúne a 12 selecciones femeninas contra 16 masculinas y el ciclismo de ruta conserva recorridos más cortos. La salida tardía ya terminó en el reloj; el desafío pendiente es que todas las líneas de llegada midan exactamente lo mismo.
 
 ## Tabla de Autoría: 
-
+| Elemento | Juan | Margarita | Gabriela |
+| :--- | :--- | :--- | :--- |
+| **Apertura y bloque de contraste (50/50 en París 2024)** | | (Redacción introductoria y desarrollo del bloque inicial) | |
+| **Sección de espera por disciplina y carrera interactiva (Bloque verde)** | Gráfico animado de corredoras por carril, datos de los 15 deportes y textos de la sección | | |
+| **Punto de giro de los años 80 y evolución histórica en el COI (Bloque rojo)** | | Investigación, gráficos en Altair, fichas desplegables de pioneras y crónica del bloque | |
+| **Límite de Sídney 2000, recorte masculino y aceleración femenina (Bloque azul)** | | | Gráfico histórico 1900–2024, galería de pruebas recortadas, cierre y crónica del bloque |
+| **Unificación de código, integración y despliegue web** | | Integración de los tres módulos en una sola webstory y publicación en GitHub Pages | |
+| **Documentación del repositorio (README, análisis de visualizaciones, diseño y uso de IA)** |  Redacción y revisión colaborativa de entregables | Redacción y revisión colaborativa de entregables | Redacción y revisión colaborativa de entregables |
