@@ -2,6 +2,7 @@
 
 ## Base de Datos General
 Gráfico: "Evolución Histórica de los Tipos de Pruebas Olímpicas"
+
 -> Características generales: 
 - Formato: CSV 
 - Unidad de análisis: Registro de participación por deportista, prueba, disciplina y edición olímpica. 
@@ -25,6 +26,7 @@ LINK: https://uccl0-my.sharepoint.com/:x:/r/personal/mortuzart_estudiante_uc_cl/
 
  ## Base de Datos Pruebas 2024
  Gráfico: "Total de Pruebas por Categoría de Género"
+
 -> Características Generales: 
 - Formato: CSV 
 - Unidad de análisis: Registro de pruebas por género del 2024 
@@ -36,4 +38,6 @@ LINK: https://uccl0-my.sharepoint.com/:x:/r/personal/mortuzart_estudiante_uc_cl/
 - JJO: Lugar/Ciudad donde se realizaron los Juegos Olímpicos. 
 - AÑO: Año en que fue aquella edición de los Juegos Olímpicos. 
 - N° PRUEBAS HOMBRES: Cantidad TOTAL del 2024 de pruebas oficiales destinadas únicamente a hombres. 
-- N° PRUEBAS MUJERES: Cantidad TOTAL del 2024 de pruebas oficiales destinadas únicamente a mujeres. 
+- N° PRUEBAS MUJERES: Cantidad TOTAL del 2024 de pruebas oficiales destinadas únicamente a mujeres.
+
+LINK: https://uccl0-my.sharepoint.com/:x:/r/personal/mortuzart_estudiante_uc_cl/_layouts/15/Doc.aspx?sourcedoc=%7BF54B7DB5-C543-4F08-8B76-9DE7C5D7AE8E%7D&file=BASE%20DE%20DATOS.xlsx&action=default&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER
