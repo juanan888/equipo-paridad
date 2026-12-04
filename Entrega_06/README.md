@@ -2,7 +2,9 @@
 El camino escondido detrás de la paridad olímpica
 
 ## Resumen - ¿De qué trata la historia?:
-El 11 de agosto de 2024, París celebró los primeros Juegos Olímpicos con paridad numérica de cupos (50% hombres y 50% mujeres). Pero al cruzar los registros de Olympedia y del Comité Olímpico Internacional (1900–2024), el hallazgo principal es otro: esa igualdad no brotó de una apertura espontánea en la cancha. La paridad fue el desenlace de una cadena precisa: primero, la entrada de mujeres a la dirigencia del COI en 1981 impulsó reformas institucionales; luego, el techo de tamaño fijado en Sídney 2000 obligó a frenar y recortar pruebas masculinas para hacer espacio a la aceleración femenina.
+El 11 de agosto de 2024, cuando se apagó el pebetero de París, el Comité Olímpico Internacional celebró el cierre de una deuda de más de un siglo: por primera vez en la historia moderna, la mitad de los cupos olímpicos pertenecían a mujeres. Sin embargo, al cruzar los registros completos de participación y pruebas disputadas entre 1900 y 2024, la foto simétrica del 50/50 empieza a mostrar sus costuras.
+
+La paridad de París no fue el resultado de una apertura natural ni pareja en todas las canchas. Al interrogar la base histórica del olimpismo, emerge otra trama: la igualdad de acreditaciones se alcanzó manteniendo cinco pruebas femeninas menos que masculinas, compensando disciplinas cerradas con otras exclusivamente femeninas y recortando eventos históricos de hombres cuando el programa chocó contra su límite físico en el año 2000.
 
 ## Hipótesis:
 En los Juegos Olímpicos de Verano, la reducción de la brecha entre pruebas femeninas y masculinas hacia Paris 2024 no fue lineal ni temprana, sino que fue el resultado de una acumulación de cambios en las recientes ediciones, marcado por el aumento de pruebas femeninas y una pausa hacia el crecimiento de las pruebas masculinas.
