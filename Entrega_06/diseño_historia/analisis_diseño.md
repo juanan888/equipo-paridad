@@ -1,6 +1,7 @@
 ## Diseño de la información y diseño de la interacción
 La página se organiza de forma vertical y por bloques temáticos que avanzan desde lo más general hasta el detalle histórico. Partimos cuestionando el titular del empate 50/50 en París 2024; luego mostramos cuánto tardaron las mujeres en ingresar a cada deporte, seguimos con la evolución completa entre 1900 y 2024, y después entramos en los cambios ocurridos dentro del Comité Olímpico Internacional (COI) en los años 80, antes de cerrar con un balance final. Ordenar el relato de esta manera nos permitió repartir bien los datos y evitar que la lectura se sintiera como una pared de números.
 
+## Recorrido del usuario 
 El recorrido está diseñado para que cualquier persona pueda leer hacia abajo de corrido, deteniéndose a explorar los datos a su propio ritmo, o bien saltar directamente a cualquier bloque mediante un menú superior:
 - Apertura: El lector se encuentra con un collage de mujeres participando de los juegos olímpicos a lo largo de sus ediciones. El lector al apretar los aros, hace que una atleta revele la webstory. 
 - Inicio: En la primera sección, el lector se encuentra con el inicio, junto a un resumen de lo que se verá. A su lado una imagen de los JJOO de 2024 en París. Luego se muestra un "resumen" de lo dicho en esta edición, comparando los cupos y la cantidad de pruebas por género.
