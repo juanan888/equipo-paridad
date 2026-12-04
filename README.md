@@ -5,4 +5,4 @@ Salida Tardía es una webstory interactiva de periodismo de datos que examina 12
 La webstory fue realizada por Gabriela Cabezas, Juan Antonio Gutiérrez y Margarita Ortúzar. 
 
 ## Acceso al proyecto: 
-Link: 
+Link: https://margaritaortuzart.github.io/entrega_06/
