@@ -21,7 +21,8 @@ Aun así, la igualdad numérica en los pasaportes olímpicos no borra las asimet
 | :--- | :--- | :--- | :--- |
 | **Apertura y bloque de contraste (50/50 en París 2024)** | | (Redacción introductoria y desarrollo del bloque inicial) | |
 | **Sección de espera por disciplina y carrera interactiva (Bloque verde)** | Gráfico animado de corredoras por carril, datos de los 15 deportes y textos de la sección | | |
-| **Punto de giro de los años 80 y evolución histórica en el COI (Bloque rojo)** | | Investigación, gráficos en Altair, fichas desplegables de pioneras y crónica del bloque | |
+| **Punto de giro de los años 80 y evolución histórica en el COI (Bloque rojo)** | | Investigación, gráficos en Altair y crónica del bloque | |
 | **Límite de Sídney 2000, recorte masculino y aceleración femenina (Bloque azul)** | | | Gráfico histórico 1900–2024, galería de pruebas recortadas, cierre y crónica del bloque |
+| **Sección ¿Qué falta para que realmente haya paridad en todo sentido en los Juegos Olímpicos? (Bloque amarillo)** | Textos de la sección y gráficos pertinentes | | |
 | **Unificación de código, integración y despliegue web** | | Integración de los tres módulos en una sola webstory y publicación en GitHub Pages | |
 | **Documentación del repositorio (README, análisis de visualizaciones, diseño y uso de IA)** |  Redacción y revisión colaborativa de entregables | Redacción y revisión colaborativa de entregables | Redacción y revisión colaborativa de entregables |
