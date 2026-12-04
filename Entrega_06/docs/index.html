@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SALIDA TARDÍA — El camino escondido detrás de la paridad olímpica</title>
+    <meta
+      name="description"
+      content="Webstory de periodismo de datos sobre 124 años de historia olímpica (1900–2024): de la foto 50/50 en París 2024 al detonante dirigencial de 1981, el recorte de 8 pruebas masculinas y la aceleración femenina."
+    />
+    <meta
+      property="og:title"
+      content="SALIDA TARDÍA — El camino escondido detrás de la paridad olímpica"
+    />
+    <meta
+      property="og:description"
+      content="Un análisis de 124 años de historia olímpica más allá de las cifras actuales: la espera en 15 deportes, el giro de 1981 en el COI y los recortes tras Sídney 2000."
+    />
+    <meta property="og:type" content="article" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./estilos/styles.css" />
+  </head>
+  <body class="is-intro-locked">
+    <div class="page-shell">
+      <!-- ===================================================================
+           PORTADA INTERACTIVA (COLLAGE DE 12 HITOS)
+           =================================================================== -->
+      <section
+        id="intro-collage"
+        class="intro-collage"
+        aria-label="Portada: Mujeres en los Juegos Olímpicos de 1900 a 2024"
+      >
+        <div id="intro-mosaic" class="intro-mosaic" aria-hidden="true"></div>
+        <div class="intro-scrim" aria-hidden="true"></div>
+
+        <div class="intro-overlay">
+          <h1 class="intro-brand-title">SALIDA TARDÍA</h1>
+          <button
+            type="button"
+            id="enter-webstory-btn"
+            class="intro-rings-btn"
+            aria-label="Presiona los aros olímpicos para entrar a la webstory Salida Tardía"
+          >
+            <svg
+              class="intro-rings-svg"
+              viewBox="0 0 320 148"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <circle cx="66" cy="56" r="42" stroke="#0081C8" stroke-width="11" />
+              <circle cx="160" cy="56" r="42" stroke="#FFFFFF" stroke-width="11" />
+              <circle cx="254" cy="56" r="42" stroke="#EE334E" stroke-width="11" />
+              <circle cx="113" cy="92" r="42" stroke="#FCB131" stroke-width="11" />
+              <circle cx="207" cy="92" r="42" stroke="#00A651" stroke-width="11" />
+            </svg>
+            <span class="intro-enter-label">Presiona los aros para entrar</span>
+          </button>
+        </div>
+
+        <div id="intro-runner-stage" class="intro-runner-stage" aria-hidden="true" hidden>
+          <div id="intro-runner-actor" class="intro-runner-actor"></div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           BARRA SUPERIOR FIJA DE NAVEGACIÓN
+           =================================================================== -->
+      <header id="masthead" class="masthead" inert aria-hidden="true">
+        <div class="masthead-inner">
+          <a
+            href="#apertura"
+            class="masthead-brand"
+            data-scroll-to="apertura"
+            aria-label="Salida Tardía — Ir a la apertura"
+          >
+            <svg width="40" height="22" viewBox="0 0 44 24" fill="none" aria-hidden="true">
+              <rect x="0" y="18" width="5" height="5" fill="#EE334E" />
+              <rect x="7" y="18" width="5" height="5" fill="#0081C8" />
+              <rect x="7" y="12" width="5" height="5" fill="#FFFFFF" />
+              <rect x="7" y="6" width="5" height="5" fill="#FCB131" />
+              <rect x="15" y="18" width="5" height="5" fill="#00A651" />
+              <rect x="15" y="12" width="5" height="5" fill="#EE334E" />
+              <rect x="22" y="18" width="5" height="5" fill="#0081C8" />
+              <rect x="22" y="12" width="5" height="5" fill="#FCB131" />
+              <rect x="22" y="6" width="5" height="5" fill="#FFFFFF" />
+              <rect x="30" y="18" width="5" height="5" fill="#EE334E" />
+              <rect x="30" y="12" width="5" height="5" fill="#00A651" />
+              <rect x="30" y="6" width="5" height="5" fill="#FCB131" />
+              <rect x="37" y="18" width="5" height="5" fill="#0081C8" />
+              <rect x="37" y="12" width="5" height="5" fill="#FFFFFF" />
+              <rect x="37" y="6" width="5" height="5" fill="#00A651" />
+            </svg>
+            <span class="masthead-brand-title">SALIDA TARDÍA</span>
+          </a>
+
+          <nav class="masthead-nav" aria-label="Capítulos del reportaje">
+            <button type="button" class="nav-pill is-active" data-target="apertura">
+              Apertura
+            </button>
+            <button type="button" class="nav-pill" data-target="datos-duros">La brecha</button>
+            <button type="button" class="nav-pill" data-target="punto-de-giro">El giro</button>
+            <button type="button" class="nav-pill" data-target="cierre-final">Desenlace</button>
+          </nav>
+
+          <div class="masthead-rings" aria-hidden="true">
+            <svg width="74" height="34" viewBox="0 0 78 36" fill="none">
+              <circle cx="14" cy="13" r="10" stroke="#0081C8" stroke-width="3" />
+              <circle cx="39" cy="13" r="10" stroke="#FFFFFF" stroke-width="3" />
+              <circle cx="64" cy="13" r="10" stroke="#EE334E" stroke-width="3" />
+              <circle cx="26.5" cy="23" r="10" stroke="#FCB131" stroke-width="3" />
+              <circle cx="51.5" cy="23" r="10" stroke="#00A651" stroke-width="3" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="read-progress-track" aria-hidden="true">
+          <div id="read-progress-bar" class="read-progress-bar"></div>
+        </div>
+      </header>
+
+      <!-- ===================================================================
+           CONTENIDO PRINCIPAL DEL REPORTAJE
+           =================================================================== -->
+      <main id="webstory-main" inert aria-hidden="true">
+        <!-- 1. APERTURA -->
+        <section id="apertura" tabindex="-1" class="section-apertura">
+          <div class="container-wide">
+            <div class="scroll-reveal">
+              <header class="apertura-header">
+                <div class="rings-center">
+                  <svg width="110" height="50" viewBox="0 0 110 50" fill="none" aria-hidden="true">
+                    <circle cx="20" cy="18" r="14" stroke="#0081C8" stroke-width="4" />
+                    <circle cx="55" cy="18" r="14" stroke="#111111" stroke-width="4" />
+                    <circle cx="90" cy="18" r="14" stroke="#EE334E" stroke-width="4" />
+                    <circle cx="37.5" cy="32" r="14" stroke="#FCB131" stroke-width="4" />
+                    <circle cx="72.5" cy="32" r="14" stroke="#00A651" stroke-width="4" />
+                  </svg>
+                </div>
+                <h1 class="hero-title text-balance-heading">
+                  El camino escondido detrás de la paridad olímpica
+                </h1>
+                <p class="hero-subtitle">
+                  Un análisis de 124 años de historia olímpica más allá de las cifras actuales
+                </p>
+              </header>
+            </div>
+
+            <div class="apertura-grid">
+              <div class="scroll-reveal flex-stretch">
+                <div class="editorial-card apertura-copy-card">
+                  <p class="editorial-dropcap">
+                    El 11 de agosto de 2024, cuando se apagó el pebetero de París, el Comité Olímpico
+                    Internacional celebró el cierre de una deuda de más de un siglo: por primera vez
+                    en la historia moderna, la mitad de los cupos olímpicos pertenecían a mujeres.
+                    Sin embargo, al cruzar los registros completos de participación y pruebas
+                    disputadas entre 1900 y 2024, la foto simétrica del
+                    <strong
+                      ><span class="text-blue">50</span>/<span class="text-red">50</span></strong
+                    >
+                    empieza a mostrar sus costuras.
+                  </p>
+                  <p>
+                    La paridad de París no fue el resultado de una apertura natural ni pareja en
+                    todas las canchas. Al interrogar la base histórica del olimpismo, emerge otra
+                    trama: la igualdad de acreditaciones se alcanzó manteniendo cinco pruebas
+                    femeninas menos que masculinas, compensando disciplinas cerradas con otras
+                    exclusivamente femeninas y recortando eventos históricos de hombres cuando el
+                    programa chocó contra su límite físico en el año 2000.
+                  </p>
+                </div>
+              </div>
+
+              <div class="scroll-reveal flex-stretch" data-delay="0.12">
+                <figure class="editorial-card apertura-figure">
+                  <div class="apertura-figure-stage">
+                    <div
+                      class="archival-plate archival-plate--paris"
+                      data-archival-plate="paris"
+                    >
+                      <img
+                        src="./assets/WhatsApp%20Image%202026-12-04%20at%2001.15.51%20(1).jpeg"
+                        alt="Ceremonia de apertura de los Juegos Olímpicos de París 2024 sobre el río Sena"
+                        referrerpolicy="no-referrer"
+                      />
+                      <span class="plate-badge">ARCHIVO · PARÍS 2024</span>
+                    </div>
+                  </div>
+                  <figcaption class="plate-caption">
+                    Por primera vez en la historia, la ceremonia inaugural salió del estadio hacia el
+                    río Sena: 85 embarcaciones desfilaron el 26 de julio de 2024 ante 300.000
+                    espectadores.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="fade-cream-to-white" aria-hidden="true"></div>
+
+        <!-- 2. LA BRECHA — PARÍS 2024 Y 124 AÑOS EN 15 DEPORTES -->
+        <section id="datos-duros">
+          <div class="section-paris-5050">
+            <div class="container-wide">
+              <div class="scroll-reveal">
+                <div class="section-intro-center">
+                  <h2 class="section-title-lg text-balance-heading">
+                    <span class="text-blue">50</span>/<span class="text-red">50</span> en París 2024
+                  </h2>
+                  <p class="section-lead-center">
+                    El equilibrio global de 5.250 cupos por sexo se sostiene mediante compensación
+                    entre disciplinas: mientras deportes exclusivamente femeninos como la gimnasia
+                    rítmica y la natación artística suman plazas de un solo lado, al bajar a la
+                    cancha persisten 157 pruebas masculinas frente a 152 femeninas (y un 51% vs. 49%
+                    de participación efectiva).
+                  </p>
+                </div>
+              </div>
+
+              <div class="two-col-cards">
+                <div class="scroll-reveal flex-stretch">
+                  <article class="editorial-card stat-card">
+                    <div class="stat-card-header stat-card-header--blue">
+                      <h3>Cupos de atletas · París 2024</h3>
+                    </div>
+                    <div class="stat-card-subbar">Asignación inicial paritaria del COI</div>
+                    <div class="stat-card-body">
+                      <div class="athletes-compare-row">
+                        <div class="athlete-figure-col">
+                          <svg viewBox="0 0 80 140" fill="none" class="athlete-svg" aria-hidden="true">
+                            <circle cx="40" cy="18" r="12" fill="#0081C8" />
+                            <path
+                              d="M22 40C22 35.5817 25.5817 32 30 32H50C54.4183 32 58 35.5817 58 40V76C58 78.7614 55.7614 81 53 81H51V126C51 129.314 48.3137 132 45 132C41.6863 132 39 129.314 39 126V86H41V126C41 129.314 38.3137 132 35 132C31.6863 132 29 129.314 29 126V81H27C24.2386 81 22 78.7614 22 76V40Z"
+                              fill="#0081C8"
+                            />
+                          </svg>
+                          <p class="athlete-big-num tabular-nums text-blue">
+                            <span
+                              data-animate-number
+                              data-target="5250"
+                              data-format="es-thousands"
+                            >0</span>
+                          </p>
+                        </div>
+                        <div class="equals-sign">=</div>
+                        <div class="athlete-figure-col">
+                          <svg viewBox="0 0 80 140" fill="none" class="athlete-svg" aria-hidden="true">
+                            <circle cx="40" cy="18" r="12" fill="#EE334E" />
+                            <path
+                              d="M27 38C28.2 34.4 31.6 32 35.4 32H44.6C48.4 32 51.8 34.4 53 38L62 72C62.7 74.6 60.7 77 58 77H54L60 96H20L26 77H22C19.3 77 17.3 74.6 18 72L27 38Z"
+                              fill="#EE334E"
+                            />
+                            <rect x="30" y="94" width="8.5" height="38" rx="4.25" fill="#EE334E" />
+                            <rect x="41.5" y="94" width="8.5" height="38" rx="4.25" fill="#EE334E" />
+                          </svg>
+                          <p class="athlete-big-num tabular-nums text-red">
+                            <span
+                              data-animate-number
+                              data-target="5250"
+                              data-format="es-thousands"
+                            >0</span>
+                          </p>
+                        </div>
+                      </div>
+                      <div class="card-callout-box">
+                        En cancha, la proporción real de quienes compitieron fue de
+                        <strong class="tabular-nums text-blue"
+                          ><span data-animate-number data-target="51" data-suffix="%">0%</span></strong
+                        >
+                        hombres y
+                        <strong class="tabular-nums text-red"
+                          ><span data-animate-number data-target="49" data-suffix="%">0%</span></strong
+                        >
+                        mujeres.
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="scroll-reveal flex-stretch" data-delay="0.12">
+                  <article class="editorial-card stat-card">
+                    <div class="stat-card-header stat-card-header--dark">
+                      <h3>
+                        329 pruebas: la
+                        <span class="highlight-pill-yellow">distancia</span>
+                        por evento
+                      </h3>
+                    </div>
+                    <div class="stat-card-body">
+                      <div>
+                        <p class="bars-subtitle">
+                          Distribución oficial del calendario olímpico de París 2024
+                        </p>
+
+                        <div
+                          id="paris-events-altair-chart"
+                          class="altair-chart altair-chart--paris"
+                          role="region"
+                          aria-label="Gráfico Altair de las 329 pruebas olímpicas de París 2024, por categoría"
+                        ></div>
+                      </div>
+
+                      <div class="card-callout-box card-callout-box--mt">
+                        La brecha de <strong>5 eventos</strong> persiste en disciplinas con menos
+                        categorías femeninas (boxeo, lucha) o torneos más reducidos (fútbol).
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="pause-spacer-top">
+                <div class="scroll-reveal">
+                  <aside class="editorial-pause">
+                    <p>
+                      <strong class="text-red">
+                        ¿Por qué en pleno 2024 las mujeres siguen disputando cinco pruebas menos que
+                        los hombres?
+                      </strong>
+                      La respuesta no está en París, sino en el punto de partida: mientras ellos
+                      compitieron desde la primera edición moderna, ellas tuvieron que esperar décadas
+                      —y en algunos casos más de un siglo— para entrar a la misma cancha.
+                    </p>
+                  </aside>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2.1 BLOQUE VERDE: 124 AÑOS EN 15 DEPORTES -->
+          <div class="track-field-green">
+            <div class="container-article">
+              <div class="scroll-reveal">
+                <article class="editorial-card">
+                  <div class="article-card-header">
+                    <h2 class="text-balance-heading">
+                      124 años en 15 deportes: los años de espera detrás de la línea de partida
+                    </h2>
+                  </div>
+
+                  <div class="article-card-body article-card-body--compact">
+                    <div class="scroll-reveal">
+                      <div class="cream-box">
+                        <p class="editorial-dropcap">
+                          Cuando el barón Pierre de Coubertin restauró los Juegos Olímpicos modernos,
+                          concibió las pistas como un espacio masculino. En París 1900 apenas
+                          compitieron 22 mujeres —en tenis, vela, croquet, hípica y golf—, muchas
+                          veces sin saber siquiera que disputaban una prueba olímpica oficial. Si se
+                          miran solo las cifras globales de participación a lo largo del siglo XX, la
+                          entrada de deportes nuevos o exhibiciones posteriores disfraza cuánto
+                          tiempo tardó en abrirse el corazón histórico del calendario.
+                        </p>
+                        <p>
+                          Para medir esa espera sin distorsiones, aislamos
+                          <strong>
+                            15 disciplinas presentes de forma continua desde los primeros Juegos
+                            modernos
+                          </strong>
+                          donde los hombres debutaron antes que las mujeres. Al ordenar la distancia
+                          entre ambos estrenos aparece una mediana de
+                          <strong>40 años de postergación</strong> y una radiografía precisa de qué
+                          disciplinas aceptó primero el olimpismo y cuáles resistieron hasta superar
+                          un siglo de puertas cerradas.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="waves-grid">
+                      <div class="scroll-reveal flex-stretch">
+                        <article class="editorial-card-sm wave-card">
+                          <div class="wave-card-top wave-card-top--blue">
+                            <span class="wave-tag">Primera oleada</span>
+                            <span class="wave-years">4 a 28 años</span>
+                          </div>
+                          <div class="wave-card-body">
+                            <h3>Precisión, agua y el quiebre de 1928</h3>
+                            <p>
+                              Primero cedieron las pruebas asociadas a la gracia o la precisión: tiro
+                              (4 años), natación (12) y esgrima (24). En
+                              <strong>Ámsterdam 1928</strong>, la presión de los Juegos Mundiales
+                              Femeninos organizados por <strong>Alice Milliat</strong> forzó el
+                              ingreso de la gimnasia y de cinco pruebas de atletismo (28 años). Pero
+                              la alarma exagerada por el cansancio en los 800 metros sirvió de
+                              excusa para vetar el fondo femenino durante décadas. El judo moderno
+                              (1964–1992) replicó esa misma brecha de 28 años.
+                            </p>
+                          </div>
+                        </article>
+                      </div>
+
+                      <div class="scroll-reveal flex-stretch" data-delay="0.1">
+                        <article class="editorial-card-sm wave-card">
+                          <div class="wave-card-top wave-card-top--red">
+                            <span class="wave-tag">Segunda oleada</span>
+                            <span class="wave-years">40 a 72 años</span>
+                          </div>
+                          <div class="wave-card-body">
+                            <h3>La larga espera del juego colectivo</h3>
+                            <p>
+                              Durante décadas, las federaciones argumentaron que sumar selecciones
+                              femeninas encarecía la logística de las villas olímpicas y carecía de
+                              competencia internacional suficiente. Recién con el impulso
+                              competitivo de la Guerra Fría se destrabaron los torneos bajo techo y
+                              de cancha: el <strong>baloncesto</strong> y el
+                              <strong>balonmano</strong> abrieron su rama femenina en
+                              <strong>Montreal 1976</strong> tras 40 años de espera, y el
+                              <strong>hockey sobre césped</strong> debutó en
+                              <strong>Moscú 1980</strong>, 72 años después del estreno masculino.
+                            </p>
+                          </div>
+                        </article>
+                      </div>
+
+                      <div class="scroll-reveal flex-stretch" data-delay="0.2">
+                        <article class="editorial-card-sm wave-card">
+                          <div class="wave-card-top wave-card-top--yellow">
+                            <span class="wave-tag">Tercera oleada</span>
+                            <span class="wave-years">84 a 108 años</span>
+                          </div>
+                          <div class="wave-card-body">
+                            <h3>Fuerza, combate y un siglo de veto</h3>
+                            <p>
+                              El núcleo más resistente combinó prejuicios médicos sobre el esfuerzo
+                              extremo y tabúes sobre la fuerza y el choque físico. El ciclismo en
+                              ruta tardó <strong>84 años</strong> (1984), el pentatlón moderno
+                              <strong>88</strong> (2000), el fútbol y la halterofilia
+                              <strong>96</strong> (1996 y 2000), la lucha libre
+                              <strong>100</strong> (2004, aún sin modalidad grecorromana) y el boxeo
+                              batió el récord con <strong>108 años</strong> hasta Londres 2012.
+                            </p>
+                          </div>
+                        </article>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="pause-spacer-green">
+                <div class="scroll-reveal">
+                  <aside class="editorial-pause editorial-pause--green">
+                    <p>
+                      Medir la distancia en años muestra el tamaño de la deuda, pero
+                      <strong class="text-yellow">esconde el ritmo al que cayó cada muro</strong>. Si
+                      ponemos las 15 disciplinas en una misma línea de tiempo, el rezago deja de ser
+                      una lista de cifras para revelar en qué décadas se destrabó realmente el
+                      programa olímpico.
+                    </p>
+                  </aside>
+                </div>
+              </div>
+
+              <!-- Explorador interactivo de los 15 deportes -->
+              <div class="scroll-reveal">
+                <article class="editorial-card">
+                  <div class="article-card-body article-card-body--compact">
+                    <div id="sport-wait-explorer">
+                      <div class="explorer-toolbar">
+                        <div
+                          class="filter-group"
+                          role="group"
+                          aria-label="Filtrar disciplinas por rango de espera"
+                        >
+                          <button
+                            type="button"
+                            class="filter-btn is-active"
+                            data-wait-filter="all"
+                          >
+                            Todas (15)
+                          </button>
+                          <button
+                            type="button"
+                            class="filter-btn"
+                            data-wait-filter="tempranas"
+                          >
+                            Espera breve (4–28a)
+                          </button>
+                          <button
+                            type="button"
+                            class="filter-btn"
+                            data-wait-filter="colectivos"
+                          >
+                            Espera media (40–72a)
+                          </button>
+                          <button
+                            type="button"
+                            class="filter-btn"
+                            data-wait-filter="resistencia-combate"
+                          >
+                            Espera larga (84–108a)
+                          </button>
+                        </div>
+
+                        <div class="legend-inline">
+                          <span class="legend-item">
+                            <span
+                              class="dot-legend"
+                              style="background-color: #0081c8"
+                            ></span>
+                            Debut masculino
+                          </span>
+                          <span class="legend-item">
+                            <span
+                              class="dot-legend"
+                              style="background-color: #ee334e"
+                            ></span>
+                            Debut femenino
+                          </span>
+                        </div>
+                      </div>
+
+                      <div class="explorer-grid">
+                        <div class="chart-panel">
+                          <div class="chart-panel-top">
+                            <span class="chart-hint">
+                              Haz clic en cualquier disciplina para leer su historia
+                            </span>
+                          </div>
+                          <div class="svg-scroll-wrap">
+                            <svg
+                              id="sport-explorer-svg"
+                              class="svg-chart svg-chart--explorer"
+                              role="img"
+                              aria-label="Gráfico de intervalos de años de espera entre debut masculino y femenino en 15 deportes olímpicos"
+                            ></svg>
+                          </div>
+                          <div id="sport-hover-readout" class="chart-readout-strip" hidden></div>
+                        </div>
+
+                        <aside class="editorial-card-sm sport-detail-card">
+                          <div>
+                            <div class="sport-detail-meta">
+                              <p id="sport-band" class="sport-detail-band"></p>
+                              <span id="sport-counter" class="sport-detail-counter"></span>
+                            </div>
+                            <h3 id="sport-name" class="sport-detail-title"></h3>
+
+                            <div class="sport-kpis-grid">
+                              <div class="sport-kpi-box">
+                                <span class="sport-kpi-label">Hombres</span>
+                                <span
+                                  id="sport-men"
+                                  class="sport-kpi-value tabular-nums text-blue"
+                                ></span>
+                              </div>
+                              <div class="sport-kpi-box">
+                                <span class="sport-kpi-label">Mujeres</span>
+                                <span
+                                  id="sport-women"
+                                  class="sport-kpi-value tabular-nums text-red"
+                                ></span>
+                              </div>
+                              <div class="sport-kpi-box">
+                                <span class="sport-kpi-label">Brecha</span>
+                                <span
+                                  id="sport-wait"
+                                  class="sport-kpi-value tabular-nums"
+                                ></span>
+                              </div>
+                            </div>
+
+                            <p id="sport-story" class="sport-detail-story"></p>
+                          </div>
+
+                          <div class="sport-detail-nav">
+                            <button type="button" id="sport-prev-btn" class="nav-step-btn">
+                              &lt; Anterior
+                            </button>
+                            <button type="button" id="sport-next-btn" class="nav-step-btn">
+                              Siguiente &gt;
+                            </button>
+                          </div>
+                        </aside>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. EL GIRO DE 1981 — LA MESA DONDE FALTABA VOZ -->
+        <section id="punto-de-giro">
+          <div class="pause-strip-cream">
+            <div class="container-question">
+              <div class="scroll-reveal">
+                <div class="giro-banner">
+                  <h2 class="text-balance-heading">
+                    ¿Qué hay <span class="text-blue">detrás</span> de la
+                    <span class="text-red">paridad</span>?
+                  </h2>
+                  <p>
+                    Al mirar el recorrido de esos 15 deportes salta a la vista un quiebre: durante
+                    ocho décadas las puertas se abrieron a cuentagotas, pero a partir de los años
+                    ochenta la curva se disparó.
+                    <strong class="text-blue">¿Qué destrabó el calendario en esa década?</strong> El
+                    primer cambio no ocurrió en las pistas ni en las piscinas, sino en la sala donde
+                    se votaban las reglas. Que París 2024 exhiba el mismo número de cupos no
+                    significa que el programa olímpico haya crecido igual para ambos sexos. Para
+                    entender cómo se cerró la brecha hay que abrir la trastienda en tres pasos
+                    consecutivos: el cambio de poder en los escritorios, el recorte de pruebas
+                    masculinas bajo un techo logístico y la aceleración paralela del calendario
+                    femenino.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="hito-80s" class="track-field-red">
+            <div class="container-article">
+              <article class="editorial-card">
+                <header class="article-card-header article-card-header--lg">
+                  <h2 class="text-balance-heading">La mesa donde faltaba voz</h2>
+                  <p class="article-card-kicker">1981: El año en que ingresaron mujeres al COI</p>
+                </header>
+
+                <div class="article-card-body">
+                  <!-- 3.1 La mesa donde faltaba voz -->
+                  <section>
+                    <div class="cream-box">
+                      <p class="editorial-dropcap">
+                        Durante 87 años, las decisiones sobre quiénes entraban al programa olímpico,
+                        qué pruebas se disputaban y qué puertas permanecían cerradas se tomaron en
+                        un espacio donde ninguna mujer tenía asiento ni voz. Mientras en las pistas y
+                        en las canchas las atletas peleaban por su lugar, la mesa donde se discutían
+                        las reglas del movimiento olímpico seguía siendo exclusivamente masculina.
+                      </p>
+                    </div>
+                  </section>
+
+                  <!-- 3.2 El Quiebre: ¿Qué pasó en los 80'? -->
+                  <div class="scroll-reveal">
+                    <section class="subsection-dashed">
+                      <h3 class="subsection-title text-balance-heading">
+                        El Quiebre: ¿Qué pasó en los 80&#39;?
+                      </h3>
+
+                      <figure class="figure-framed">
+                        <div
+                          class="archival-plate archival-plate--baden"
+                          data-archival-plate="baden"
+                        >
+                          <img
+                            src="./assets/congreso-baden-baden.jpg"
+                            alt="Mesa del XI Congreso Olímpico de 1981 en Baden-Baden, Alemania Occidental"
+                            referrerpolicy="no-referrer"
+                          />
+                          <span class="plate-badge">ARCHIVO · BADEN-BADEN 1981</span>
+                        </div>
+                        <figcaption class="plate-caption">
+                          XI Congreso Olímpico de Baden-Baden (1981), el escenario donde se quebró el
+                          monopolio masculino en el COI.
+                        </figcaption>
+                      </figure>
+
+                      <p class="prose-p">
+                        En 1981, durante el Congreso Olímpico de Baden-Baden, en Alemania
+                        Occidental, cambió el movimiento olímpico para siempre. Bajo la presidencia de
+                        <button
+                          type="button"
+                          class="person-trigger-btn"
+                          data-person-trigger
+                          data-person="samaranch"
+                        >Juan Antonio Samaranch</button
+                        >, y en medio de tensiones políticas y presiones por modernizar la
+                        institución, el Comité Olímpico Internacional (COI) incorporó por primera vez
+                        a dos mujeres como miembros oficiales: la finlandesa
+                        <strong>Pirjo Häggman</strong> y la venezolana
+                        <strong>Flor Isava-Fonseca</strong>.
+                      </p>
+                    </section>
+                  </div>
+
+                  <!-- 3.3 De la pista a la dirigencia -->
+                  <div class="scroll-reveal">
+                    <section class="subsection-dashed subsection-dashed--lg">
+                      <h3 class="subsection-title text-balance-heading">
+                        De la pista a la dirigencia
+                      </h3>
+
+                      <div class="callout-bold-box">
+                        <p>
+                          Ninguna de las dos mujeres llegó al COI a aprender sobre el deporte desde
+                          afuera.
+                        </p>
+                      </div>
+
+                      <!-- Pirjo Häggman -->
+                      <div class="scroll-reveal">
+                        <div class="bio-grid-left">
+                          <figure class="editorial-card-sm bio-figure">
+                            <div
+                              class="archival-plate archival-plate--pirjo"
+                              data-archival-plate="pirjo"
+                            >
+                              <img
+                                src="./assets/pirjo%20wilmi-haggman.jpg"
+                                alt="Pirjo Häggman en competencia olímpica"
+                                referrerpolicy="no-referrer"
+                              />
+                            </div>
+                            <figcaption>
+                              <p class="bio-figure-name">Pirjo Häggman</p>
+                            </figcaption>
+                          </figure>
+                          <div class="bio-text-col">
+                            <p>
+                              Pirjo Häggman fue una exatleta olímpica finlandesa. Había competido en
+                              tres Juegos Olímpicos (Múnich 1972, Montreal 1976 y Moscú 1980),
+                              corrió los 400 metros planos, rozando el podio en las finales, y sumó
+                              la plata en el relevo 4x400 en 1974. Con su formación en Ciencias del
+                              Deporte, asumió la presidencia del Comité de la Mujer de la federación
+                              atlética de su país en 1982 e integró la Comisión de Atletas y del
+                              Programa Olímpico del COI.
+                            </p>
+                            <p>
+                              Desde esos espacios impulsó el desarrollo y la apertura de disciplinas
+                              para mujeres en el atletismo y el programa olímpico, disputando la idea
+                              de que ciertas pruebas eran &quot;demasiado exigentes&quot; para
+                              ellas. Su trayectoria en el organismo terminaría de forma abrupta en
+                              1999, al renunciar tras el escándalo de corrupción de Salt Lake City
+                              2002 por los vínculos de su exmarido como consultor del comité
+                              organizador.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Flor Isava-Fonseca -->
+                      <div class="scroll-reveal">
+                        <div class="bio-grid-right bio-grid-right--mobile-border">
+                          <div class="bio-text-col">
+                            <p>
+                              A su lado, Flor Isava-Fonseca traía décadas de impulso al deporte
+                              ecuestre y a la organización deportiva en Venezuela y la región, desde
+                              la fundación de la federación ecuestre en 1947 y la creación de la
+                              Copa Confraternidad Amazonas. Fue de las primeras mujeres y la primera
+                              latinoamericana en integrar la asamblea del Comité Olímpico
+                              Internacional (COI). Al sumarse al COI en 1981 y convertirse en 1990
+                              en la primera mujer en la Junta Ejecutiva, abrió un camino dirigencial
+                              inédito para las mujeres y para América Latina dentro del organismo.
+                            </p>
+                            <p>
+                              Destacó por impulsar la presencia femenina y la equidad en el deporte
+                              mundial: tras nueve años como miembro del COI observando y promoviendo
+                              la apertura de espacios, en 1994 se convirtió además en la primera
+                              mujer en postularse a una vicepresidencia del organismo y defendió la
+                              inclusión del sóftbol femenino en el programa olímpico (que debutó en
+                              Atlanta 1996). A ello sumó su labor como Comisionada Especial para el
+                              Deporte Nacional (1989) y la creación de su fundación (1990–1991) para
+                              llevar actividades deportivas y educativas a barrios y recintos
+                              penitenciarios en Venezuela.
+                            </p>
+                          </div>
+                          <figure class="editorial-card-sm bio-figure">
+                            <div
+                              class="archival-plate archival-plate--flor"
+                              data-archival-plate="flor"
+                            >
+                              <img
+                                src="./assets/Flor%20Isava%20%E2%80%93%20Fonseca.jpg"
+                                alt="Retrato de Flor Isava-Fonseca"
+                                referrerpolicy="no-referrer"
+                              />
+                            </div>
+                            <figcaption>
+                              <p class="bio-figure-name">Flor Isava-Fonseca</p>
+                            </figcaption>
+                          </figure>
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+
+                  <!-- 3.4 Gráfico histórico 1900-2024 -->
+                  <div class="scroll-reveal">
+                    <section class="subsection-dashed">
+                      <h3 class="subsection-title text-balance-heading">
+                        Evolución Histórica de los Tipos de Pruebas Olímpicas (1900–2024)
+                      </h3>
+
+                      <div id="historical-events-chart" class="chart-panel">
+                        <div class="chart-panel-top chart-panel-top--between">
+                          <div
+                            id="series-toggle-group"
+                            class="series-toggle-group"
+                            role="group"
+                            aria-label="Activar o desactivar series del gráfico"
+                          ></div>
+                        </div>
+
+                        <div class="svg-scroll-wrap">
+                          <svg
+                            id="historical-svg"
+                            class="svg-chart svg-chart--history"
+                            role="img"
+                            aria-label="Evolución histórica de los tipos de pruebas olímpicas entre 1900 y 2024"
+                          ></svg>
+                          <div id="history-tooltip" class="history-tooltip" role="status"></div>
+                        </div>
+
+                        <div class="chart-readout-strip">
+                          <span id="history-readout-title" style="font-weight: 700">
+                            Pasa el cursor o toca un año para ver el detalle
+                          </span>
+                          <span id="history-readout-values" class="tabular-nums"></span>
+                        </div>
+                      </div>
+
+                      <p class="prose-p">
+                        Entrar a la asamblea no cambió de inmediato cada prueba del calendario, pero
+                        alteró quién estaba sentado cuando se discutían las reglas. Por primera vez,
+                        quienes definían la estructura olímpica tenían enfrente a dos mujeres que
+                        habían vivido el deporte desde adentro, en un proceso que con los años
+                        empujaría la expansión de pruebas femeninas y la reconfiguración del
+                        programa.
+                      </p>
+                    </section>
+                  </div>
+
+                  <!-- 3.5 Mujeres en el COI en la actualidad -->
+                  <div class="scroll-reveal">
+                    <section class="subsection-dashed">
+                      <h3 class="subsection-title text-balance-heading">
+                        Mujeres en el COI en la actualidad
+                      </h3>
+
+                      <div class="cream-box">
+                        <p>
+                          Cuatro décadas después de aquel ingreso, hoy cuenta el COI con una
+                          <strong class="tabular-nums">presencia femenina del 40%</strong> y con
+                          <button
+                            type="button"
+                            class="person-trigger-btn"
+                            data-person-trigger
+                            data-person="coventry"
+                          >Kirsty Coventry</button
+                          >, exnadadora olímpica zimbabuense y múltiple medallista, asumiendo en
+                          <strong
+                            >junio de 2025 como la primera presidenta en la historia del
+                            organismo</strong
+                          >. Sin embargo, la paridad numérica en los cupos convive con asimetrías
+                          pendientes en las pruebas y reglamentos: la historia olímpica no se cerró
+                          en un solo día, sino en una disputa larga entre la pista, las reglas y los
+                          escritorios donde se deciden. Así es como hoy el escenario institucional
+                          es otro, y se espera que, teniendo a Kirsty como presidenta, aumente aún
+                          más la paridad en todo sentido en el programa olímpico.
+                        </p>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="pause-strip-cream">
+            <div class="container-article">
+              <div class="scroll-reveal">
+                <aside class="editorial-pause">
+                  <p>
+                    Con mujeres sentadas en la mesa de decisiones, la presión por abrir nuevas
+                    pruebas dejó de ser simbólica. Pero sumar medallas femeninas chocó pronto con un
+                    límite físico: los Juegos Olímpicos ya no cabían en ninguna ciudad sede. Para
+                    cumplir la promesa de igualdad, el COI tuvo que tomar una decisión inédita:
+                    <strong class="text-red">frenar y recortar el programa masculino</strong>.
+                  </p>
+                </aside>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. EL LÍMITE DEL CRECIMIENTO (FONDO AZUL) -->
+          <div id="limite-crecimiento" class="track-field-blue">
+            <div class="container-article">
+              <article class="editorial-card">
+                <div class="article-card-header">
+                  <h2 class="text-balance-heading">
+                    El límite del crecimiento: cómo Sídney 2000 frenó el programa masculino
+                  </h2>
+                </div>
+
+                <div class="article-card-body">
+                  <section style="display: flex; flex-direction: column; gap: 20px">
+                    <div class="cream-box">
+                      <p>
+                        Cuando el impulso dirigencial nacido en 1981 exigió equilibrar las medallas,
+                        el COI chocó contra un muro físico: en Sídney 2000 los Juegos alcanzaron 300
+                        pruebas y superaron los 10.600 deportistas. Para frenar el «gigantismo
+                        olímpico», el organismo fijó un techo cercano a los
+                        <strong>10.500 atletas</strong>. Con un cupo finito, igualar la balanza
+                        obligó a congelar primero la expansión masculina (de 169 pruebas en Sídney a
+                        166 en Pekín) y luego a recortar eventos históricos de hombres: entre Tokio
+                        2020 y París 2024 desaparecieron
+                        <strong>8 pruebas masculinas netas</strong> (−12 respecto al máximo de
+                        2000).
+                      </p>
+                      <p>
+                        El ajuste afectó de forma directa a quienes llevaban décadas entrenando para
+                        pruebas que dejaron de existir. En el atletismo, el sacrificio cayó sobre los
+                        <strong>50 kilómetros marcha</strong>, la prueba más larga y agónica del
+                        calendario olímpico —antes disputada exclusivamente por hombres desde Los
+                        Ángeles 1932—, eliminada tras Tokio para abrir paso a un relevo mixto. En
+                        halterofilia y boxeo, el equilibrio numérico se alcanzó achicando los cuadros
+                        masculinos de 7 a 5 y de 8 a 7 categorías de peso respectivamente, dejando a
+                        decenas de pesistas y boxeadores fuera del ciclo olímpico para financiar la
+                        apertura femenina dentro del mismo techo logístico.
+                      </p>
+                    </div>
+
+                    <!-- Desglose fijo de las 8 pruebas masculinas recortadas -->
+                    <div class="editorial-card-sm" style="background-color: #f4efe6">
+                      <div class="cuts-header">
+                        <span>
+                          Desglose técnico de las 8 pruebas masculinas recortadas (165 → 157)
+                        </span>
+                      </div>
+                      <div id="cuts-grid" class="cuts-grid"></div>
+                    </div>
+                  </section>
+
+                  <div class="scroll-reveal">
+                    <aside class="editorial-pause">
+                      <p>
+                        Esos ocho recortes fueron apenas el último ajuste de una reingeniería de
+                        veinticuatro años. Al observar la serie completa desde 1900,
+                        <strong class="text-blue">
+                          se distingue con nitidez el momento exacto en que la expansión masculina
+                          tocó techo
+                        </strong>
+                        y cedió su espacio para cerrar la tijera.
+                      </p>
+                    </aside>
+                  </div>
+
+                  <!-- Scrollytelling -->
+                  <section id="visualizacion" style="padding-top: 8px">
+                    <div class="scrolly-grid">
+                      <div class="scrolly-sticky">
+                        <div class="editorial-card">
+                          <div class="scrolly-header">
+                            <h2>Contención y redistribución (1900–2024)</h2>
+                            <div class="mode-switch" role="group" aria-label="Modo de visualización">
+                              <button
+                                type="button"
+                                class="mode-btn is-active"
+                                data-scrolly-mode="events"
+                              >
+                                Pruebas
+                              </button>
+                              <button
+                                type="button"
+                                class="mode-btn"
+                                data-scrolly-mode="athletes"
+                              >
+                                % Atletas
+                              </button>
+                            </div>
+                          </div>
+
+                          <div class="scrolly-body">
+                            <div class="chart-panel">
+                              <div class="scrolly-legend">
+                                <span class="legend-item">
+                                  <span
+                                    class="square-legend"
+                                    style="background-color: #0081c8"
+                                  ></span>
+                                  Masculinas
+                                </span>
+                                <span class="legend-item">
+                                  <span
+                                    class="square-legend"
+                                    style="background-color: #ee334e"
+                                  ></span>
+                                  Femeninas
+                                </span>
+                                <span class="legend-item">
+                                  <span
+                                    class="square-legend"
+                                    style="background-color: #00a651"
+                                  ></span>
+                                  Mixtas / Abiertas
+                                </span>
+                              </div>
+
+                              <div class="svg-scroll-wrap">
+                                <svg
+                                  id="scrolly-svg"
+                                  class="svg-chart svg-chart--scrolly"
+                                  role="img"
+                                  aria-label="Gráfico de áreas apiladas sobre contención y redistribución de pruebas olímpicas 1900–2024"
+                                ></svg>
+                              </div>
+
+                              <div id="scrolly-readout" class="chart-readout-strip" hidden></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div id="scrolly-steps" class="scrolly-steps-col"></div>
+                    </div>
+                  </section>
+
+                  <div class="scroll-reveal">
+                    <aside class="editorial-pause">
+                      <p>
+                        En el gráfico, el ascenso de la curva roja parece un trazo continuo. En la
+                        pista, en cambio,
+                        <strong class="text-green">
+                          cada prueba nueva implicó derribar décadas de vetos médicos y prejuicios
+                        </strong>
+                        sobre qué podía soportar el cuerpo de una mujer.
+                      </p>
+                    </aside>
+                  </div>
+
+                  <!-- Aceleración femenina -->
+                  <section style="padding-top: 8px; display: flex; flex-direction: column; gap: 24px">
+                    <h3 class="subsection-title text-balance-heading">
+                      La aceleración femenina: de 50 pruebas a 152 en paralelo
+                    </h3>
+
+                    <p class="prose-p">
+                      Mientras el bloque masculino cedía terreno bajo el techo de Sídney, la curva
+                      femenina vivió su expansión más acelerada: saltó de 50 pruebas en Moscú 1980
+                      a 152 en París 2024. Pero detrás de ese salto estadístico hubo que desmontar
+                      décadas de vetos médicos y culturales dentro de las federaciones.
+                    </p>
+
+                    <div class="scroll-reveal">
+                      <div class="story-feature-left">
+                        <div>
+                          <p class="story-kicker text-blue">Los Ángeles 1984 · Resistencia</p>
+                          <h3 class="story-title">El muro de la resistencia</h3>
+                          <p class="story-text">
+                            Durante más de ochenta años, la dirigencia olímpica prohibió que las
+                            mujeres corrieran distancias largas bajo el argumento pseudocientífico
+                            de que el esfuerzo extremo dañaba su capacidad reproductiva. El veto
+                            cayó recién el 5 de agosto de 1984, cuando la estadounidense
+                            <strong>Joan Benoit</strong> cruzó en solitario el túnel del Memorial
+                            Coliseum de Los Ángeles para ganar el primer maratón olímpico femenino
+                            de la historia (2h24m52s). Aquel mismo verano debutó el ciclismo en ruta
+                            femenino tras 84 años de espera; sin embargo, la equiparación total en
+                            el agua tardaría casi cuatro décadas más: los 1.500 metros libres
+                            femeninos recién ingresaron en Tokio 2020.
+                          </p>
+                        </div>
+                        <figure class="editorial-card-sm bg-white" style="margin: 0">
+                          <div
+                            class="archival-plate archival-plate--milestone"
+                            data-archival-plate="joan"
+                          >
+                            <img
+                              src="./assets/1984%20mujres.jpg"
+                              alt="Joan Benoit celebrando su triunfo en el primer maratón olímpico femenino de Los Ángeles 1984"
+                              referrerpolicy="no-referrer"
+                            />
+                            <span class="plate-badge">LOS ÁNGELES · 1984</span>
+                          </div>
+                          <figcaption class="plate-caption">
+                            Joan Benoit rompió en Los Ángeles 1984 décadas de exclusión en pruebas
+                            de fondo.
+                          </figcaption>
+                        </figure>
+                      </div>
+                    </div>
+
+                    <div class="scroll-reveal" data-delay="0.1">
+                      <div class="story-feature-right">
+                        <figure class="editorial-card-sm bg-white" style="margin: 0">
+                          <div
+                            class="archival-plate archival-plate--milestone"
+                            data-archival-plate="nicola"
+                          >
+                            <img
+                              src="./assets/WhatsApp%20Image%202026-12-04%20at%2001.17.03.jpeg"
+                              alt="Nicola Adams celebrando su medalla de oro olímpica en Londres 2012"
+                              referrerpolicy="no-referrer"
+                            />
+                            <span class="plate-badge">LONDRES · 2012</span>
+                          </div>
+                          <figcaption class="plate-caption">
+                            Nicola Adams obtuvo el primer oro olímpico del boxeo femenino 108 años
+                            después del debut masculino.
+                          </figcaption>
+                        </figure>
+                        <div>
+                          <p class="story-kicker text-red">Londres 2012 · Fuerza y combate</p>
+                          <h3 class="story-title">El último bastión del combate</h3>
+                          <p class="story-text">
+                            Si la resistencia física abrió en los ochenta, los deportes de fuerza y
+                            contacto fueron la última frontera. Tras el ingreso del judo (1992), la
+                            halterofilia (2000) y la lucha libre (2004), solo quedaba una disciplina
+                            de verano completamente cerrada a las mujeres: el boxeo. En agosto de
+                            2012, exactamente 108 años después de que los hombres subieran por primera
+                            vez al cuadrilátero olímpico en San Luis 1904, la británica
+                            <strong>Nicola Adams</strong> se colgó el primer oro femenino en el
+                            ExCeL Arena de Londres, cerrando en el ring la salida tardía que había
+                            comenzado más de un siglo antes.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. PARIDAD PENDIENTE Y PROYECCIONES (FONDO AMARILLO) -->
+        <section aria-labelledby="titulo-paridad-pendiente">
+          <div class="pause-strip-white">
+            <div class="container-article">
+              <div class="scroll-reveal">
+                <aside class="editorial-pause">
+                  <p>
+                    Con el ingreso del boxeo en Londres 2012 cayó el último veto total de los Juegos
+                    de Verano y el camino quedó despejado para la foto paritaria de París 2024. Pero,
+                    una vez igualados los cupos en la ceremonia inaugural,
+                    <strong class="text-blue">
+                      ¿qué tan pareja es realmente la competencia dentro de cada disciplina?
+                    </strong>
+                  </p>
+                </aside>
+              </div>
+            </div>
+          </div>
+
+          <div id="paridad-pendiente" class="track-field-yellow">
+            <div class="container-article">
+              <div class="scroll-reveal">
+                <article class="editorial-card">
+                  <header class="article-card-header article-card-header--yellow">
+                    <h2 id="titulo-paridad-pendiente" class="text-balance-heading">
+                      ¿Qué falta para que realmente haya paridad en todo sentido en los Juegos
+                      Olímpicos?
+                    </h2>
+                  </header>
+
+                  <div class="article-card-body">
+                    <section>
+                      <div class="cream-box">
+                        <p class="editorial-dropcap">
+                          Alcanzar el 50/50 en la asignación de acreditaciones resolvió la foto
+                          general de la ceremonia inaugural, pero no borró las diferencias en el
+                          reglamento cotidiano de las competencias. En París 2024 las mujeres
+                          disputaron cinco medallas menos que los hombres (152 pruebas femeninas
+                          frente a 157 masculinas) y representaron el 49% de quienes efectivamente
+                          compitieron en cancha. La brecha ya no está en el acceso global a la Villa
+                          Olímpica, sino en formatos, distancias, categorías de peso y modalidades
+                          enteras que siguen diseñadas de forma asimétrica.
+                        </p>
+                        <p>
+                          Una paridad genuina en todo sentido también exige mirar las exclusiones que
+                          operan en la dirección inversa. Para equilibrar las cifras globales sin
+                          abrir más cupos masculinos, el programa olímpico conservó disciplinas
+                          reservadas solo para mujeres: la
+                          <strong>gimnasia rítmica</strong> continúa cerrada a los hombres pese a
+                          contar con circuitos masculinos activos a nivel internacional, y en la
+                          <strong>natación artística</strong> recién en París 2024 se permitió sumar
+                          hasta dos nadadores en la rutina por equipos, sin abrir todavía una prueba
+                          masculina ni un dúo mixto olímpico.
+                        </p>
+                      </div>
+                    </section>
+
+                    <div class="scroll-reveal">
+                      <section class="subsection-dashed">
+                        <h3 class="subsection-title text-balance-heading">
+                          Las 4 asimetrías vigentes dentro de la cancha
+                        </h3>
+
+                        <p class="prose-p">
+                          Más allá del equilibrio de cupos totales, cuatro deportes tradicionales del
+                          programa olímpico mantuvieron en París 2024 reglas explícitamente
+                          desiguales entre su rama masculina y su rama femenina:
+                        </p>
+
+                        <div id="asymmetries-chart" class="asymmetries-box">
+                          <div class="chart-panel-top chart-panel-top--between">
+                            <div class="legend-inline">
+                              <span class="legend-item" style="font-weight: 700">
+                                <span
+                                  class="square-legend"
+                                  style="background-color: #0081c8"
+                                ></span>
+                                Rama masculina (100% referencia)
+                              </span>
+                              <span class="legend-item" style="font-weight: 700">
+                                <span
+                                  class="square-legend"
+                                  style="background-color: #ee334e"
+                                ></span>
+                                Rama femenina
+                              </span>
+                            </div>
+                            <span class="chart-hint">
+                              Selecciona una disciplina para ver su detalle
+                            </span>
+                          </div>
+
+                          <div class="asymmetries-grid">
+                            <div id="asymmetries-list" class="asymmetry-list"></div>
+
+                            <aside class="asymmetry-detail-panel">
+                              <div>
+                                <div class="asymmetry-detail-top">
+                                  <span class="badge-gold-solid">París 2024</span>
+                                  <span id="asym-detail-gap" class="asymmetry-detail-gap"></span>
+                                </div>
+                                <h4 id="asym-detail-title" class="asymmetry-detail-title"></h4>
+                                <p id="asym-detail-unit" class="asymmetry-detail-unit"></p>
+
+                                <div class="asymmetry-compare-boxes">
+                                  <div class="asymmetry-compare-box">
+                                    <span class="compare-sex-kicker compare-sex-kicker--men"
+                                      >Hombres</span
+                                    >
+                                    <span id="asym-detail-men" class="compare-sex-val"></span>
+                                  </div>
+                                  <div class="asymmetry-compare-box">
+                                    <span class="compare-sex-kicker compare-sex-kicker--women"
+                                      >Mujeres</span
+                                    >
+                                    <span id="asym-detail-women" class="compare-sex-val"></span>
+                                  </div>
+                                </div>
+
+                                <p id="asym-detail-desc" class="asymmetry-detail-desc"></p>
+                              </div>
+
+                              <div class="asymmetry-projection-wrap">
+                                <div class="asymmetry-projection-box">
+                                  <span class="projection-label"
+                                    >Proyección Los Ángeles 2028</span
+                                  >
+                                  <p id="asym-detail-projection" class="projection-text"></p>
+                                </div>
+                              </div>
+                            </aside>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. DESENLACE -->
+        <section id="cierre-final" class="section-cierre">
+          <div class="container-narrow">
+            <div class="scroll-reveal">
+              <article class="editorial-card cierre-card">
+                <header class="cierre-header">
+                  <div class="cierre-rings">
+                    <svg width="88" height="40" viewBox="0 0 110 50" fill="none" aria-hidden="true">
+                      <circle cx="20" cy="18" r="14" stroke="#0081C8" stroke-width="4" />
+                      <circle cx="55" cy="18" r="14" stroke="#111111" stroke-width="4" />
+                      <circle cx="90" cy="18" r="14" stroke="#EE334E" stroke-width="4" />
+                      <circle cx="37.5" cy="32" r="14" stroke="#FCB131" stroke-width="4" />
+                      <circle cx="72.5" cy="32" r="14" stroke="#00A651" stroke-width="4" />
+                    </svg>
+                  </div>
+                  <h2 class="text-balance-heading">
+                    Lo que deja la carrera en la cancha y en los escritorios
+                  </h2>
+                </header>
+                <div>
+                  <p class="editorial-dropcap-blue cierre-p cierre-p--mb">
+                    La foto del 50/50 en la inauguración de París 2024 y la llegada de Kirsty
+                    Coventry en junio de 2025 como la primera presidenta en la historia del Comité
+                    Olímpico Internacional marcan el punto más alto de una transformación que empezó
+                    en los escritorios en 1981 y terminó reescribiendo el calendario en las pistas.
+                  </p>
+                  <p class="cierre-p">
+                    Aun así, la igualdad numérica en las acreditaciones olímpicas no borra las
+                    asimetrías que persisten en el reglamento. En París se disputaron 157 pruebas
+                    masculinas frente a 152 femeninas; la lucha grecorromana continúa prohibida para
+                    las mujeres; el boxeo mantiene seis categorías femeninas contra siete
+                    masculinas; el torneo de fútbol reúne a 12 selecciones femeninas frente a 16
+                    masculinas, y el ciclismo de ruta conserva recorridos más cortos para ellas. La
+                    salida tardía terminó en el reloj de las inscripciones, pero la carrera por que
+                    todas las pistas midan exactamente lo mismo sigue abierta.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="scroll-reveal" data-delay="0.1">
+              <div class="cta-wrap">
+                <a
+                  href="https://github.com/juanan888/equipo-paridad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cta-button"
+                >
+                  <span>Conoce cómo hicimos esta webstory</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="fade-white-to-black" aria-hidden="true"></div>
+
+      <footer id="site-footer" class="site-footer" inert aria-hidden="true">
+        <div class="site-footer-inner">
+          <span>Gabriela Cabezas, Juan Antonio Gutiérrez y Margarita Ortúzar</span>
+          <a href="#apertura" id="back-to-top" class="back-to-top">Volver arriba</a>
+        </div>
+      </footer>
+
+      <!-- Popover flotante de perfiles del COI -->
+      <div id="person-popover" class="person-popover" role="tooltip" hidden>
+        <div id="person-popover-media" class="person-popover-media"></div>
+        <div id="person-popover-caption" class="person-popover-caption"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./javascript/app.js"></script>
+  </body>
+</html>
