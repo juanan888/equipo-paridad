@@ -16,6 +16,9 @@ Hoy el balance se sostiene sobre dos frentes complementarios. En la cancha, los 
 
 Aun así, la igualdad numérica en los pasaportes olímpicos no borra las asimetrías que persisten en el reglamento: siguen disputándose 157 pruebas masculinas frente a 152 femeninas, la lucha grecorromana continúa cerrada para las mujeres, el boxeo mantiene 6 categorías femeninas frente a 7 masculinas, el fútbol reúne a 12 selecciones femeninas contra 16 masculinas y el ciclismo de ruta conserva recorridos más cortos. La salida tardía ya terminó en el reloj; el desafío pendiente es que todas las líneas de llegada midan exactamente lo mismo.
 
+### ¿Cómo evolucionó a lo largo del trabajo?
+La hipótesis partió en la Entrega 1 centrada en el conteo de atletas, disciplinas y oportunidades de medalla en París 2024 para cuestionar si el 50/50 de participantes implicaba equidad real. Luego se enfocó en la Entrega 2 en las brechas de décadas para abrir pruebas femeninas equivalentes (con un promedio superior a medio siglo y rezagos extremos como el boxeo o el fútbol), y posteriormente, al reorientar el análisis hacia el conteo de pruebas en una base longitudinal de 1900 a 2024, evolucionó hacia la idea de que el acercamiento a la paridad no fue lineal ni espontáneo, sino resultado de un quiebre institucional en los años 80 (con la entrada de mujeres al COI en 1981) y de una reestructuración reciente que incluyó el freno y recorte de pruebas masculinas a partir del techo de Sídney 2000. 
+
 ## Tabla de Autoría: 
 | Elemento | Juan | Margarita | Gabriela |
 | :--- | :--- | :--- | :--- |
