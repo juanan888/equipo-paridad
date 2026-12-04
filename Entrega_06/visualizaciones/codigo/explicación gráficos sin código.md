@@ -1,1 +1,1 @@
-
+Para los gráficos que no tienen códigos específicos, se trabajó con las bases de datos (CSV). Para los que tenían códigos altair, pero no fueron utilizados puramente en el index, adjuntamos los códigos a IA Studio, y a través de esta herramienta, fuimos editando cómo es que queríamos que se vieran. Para la creación de gráficos sin códigos, utilizamos IA Studio y le proporcionamos la información correspondiente, con una idea de cómo queríamos que se viera el gráfico. Mientras nos daba resultados, íbamos editando en el proceso. 
